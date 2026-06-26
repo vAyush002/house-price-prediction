@@ -77,4 +77,4 @@ Given a dataset of residential homes in Ames, Iowa, the objective is to predict 
 | CV RMSE (5-fold)| ~0.1338    |
 
 ---
-## kaggle notebook link : [https://www.kaggle.com/code/ashish2k22a318/housepriceprediction-rank-615-4531](url)
+
